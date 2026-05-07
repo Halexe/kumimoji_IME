@@ -4,6 +4,12 @@
 <array>
 	<dict>
 		<key>phrase</key>
+		<string>㋿</string>
+		<key>shortcut</key>
+		<string>れいわ</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
 		<string>㌀</string>
 		<key>shortcut</key>
 		<string>あぱーと</string>
@@ -529,6 +535,30 @@
 		<string>㍗</string>
 		<key>shortcut</key>
 		<string>わっと</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>㍻</string>
+		<key>shortcut</key>
+		<string>へいせい</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>㍼</string>
+		<key>shortcut</key>
+		<string>しょうわ</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>㍽</string>
+		<key>shortcut</key>
+		<string>たいしょう</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>㍾</string>
+		<key>shortcut</key>
+		<string>めいじ</string>
 	</dict>
 	<dict>
 		<key>phrase</key>

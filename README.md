@@ -54,4 +54,4 @@ cp mac_ime_dict.plist ~/Library/Dictionaries/
 
 ## エントリ数
 
-90語（㌀〜㍗、㍿、🈀）
+95語（㋿、㌀〜㍗、㍻〜㍾、㍿、🈀）
